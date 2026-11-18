@@ -1,4 +1,4 @@
-# StageOne 城市現場：Wireframe 版型規格
+# StageOne 城市現場：線稿圖版型規格
 
 > 6 套風格（`01-rave-style`、`02-salon-style`、`03-esports-style`、`04-biennale-style`、`05-camping-style`、`06-carnival-style`，每套都是 Bootstrap 5＋HTML＋CSS＋少量 JS 的獨立專案）共用這份版型規格。
 > 本文件只規定**資訊架構與版型**：頁面清單、區塊順序、欄數配置、元件、互動與狀態、RWD。

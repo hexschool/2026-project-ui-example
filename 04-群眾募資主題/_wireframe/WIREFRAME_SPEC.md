@@ -1,4 +1,4 @@
-# 島造 ISLANDMAKE 在地製造提案平台：Wireframe 版型規格
+# 島造 ISLANDMAKE 在地製造提案平台：線稿圖版型規格
 
 > 所有設計風格（每套一個獨立專案：Bootstrap 5 Sass＋Bootstrap Icons＋HTML＋CSS＋少量 JS，唯一的編譯工具是 sass CLI）共用這份版型規格。
 > 本文件只規定**資訊架構與版型**：頁面清單、區塊順序、欄數配置、元件、互動與狀態、RWD。
