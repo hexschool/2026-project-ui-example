@@ -68,6 +68,8 @@ for (const theme of themes) {
     // 複製卡片改資料時，容易漏改按鈕：卡片裡的連結只能是這套風格自己的
     const card = (index.match(new RegExp(`aria-labelledby="${id}"[^>]*>[^]*?</article>`)) || [''])[0]
     expect(card, `index.html：找不到 aria-labelledby="${id}" 的卡片`)
+    // 總目錄的縮圖連到卡片錨點（見 directory.js 的 cardHref）
+    expect(index.includes(`<article class="style-card" id="${theme.slug}-${style.no}" aria-labelledby="${id}">`), `index.html：${theme.name} ${style.no} 的卡片缺少 id="${theme.slug}-${style.no}"`)
     const own = [`preview.html#${theme.slug}/${style.dir}/`, `${repo}${encodeURIComponent(theme.dir)}/${style.dir}"`]
     for (const [, link] of card.matchAll(/href=("[^"]+")/g)) {
       expect(own.some((start) => link.slice(1).startsWith(start)), `index.html：${theme.name} ${style.no} 的卡片連到別處 ${link}`)
