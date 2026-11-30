@@ -2,7 +2,9 @@
 
 六角學院 2026 專題班的 UI 風格範例。每個主題類型一個資料夾，底下再依視覺風格分成多個獨立專案。
 
-**從這裡開始：打開 <https://2026-training-course.hexschool.io>，或用瀏覽器打開根目錄的 [`index.html`](./index.html)（UI 風格範例站）**。最前面是總目錄，列出所有主題類型與風格；下面有使用步驟，以及每套風格的「網站樣式」「Guideline」「原始碼」三個入口與全部頁面（名詞清單已寫好，目前在 `index.html` 裡先註解隱藏）。
+**從這裡開始：打開 <https://2026-training-course.hexschool.io>，或用瀏覽器打開根目錄的 [`index.html`](./index.html)（UI 風格範例站）**。最前面是總目錄，列出所有主題類型與風格；下面是範例站的使用方式，以及每套風格的「網站樣式」「Guideline」「原始碼」三個入口與全部頁面（名詞清單已寫好，目前在 `index.html` 裡先註解隱藏）。
+
+選風格、套進專案的步驟只寫在 [`guide.html`](./guide.html)（套用指南），`index.html` 只放入口連結。里程碑文件會連到 `guide.html` 的 `#step-1`～`#step-5`、`#troubleshooting`，改這些 id 前請先確認里程碑文件。
 
 | 主題類型 | 資料夾 | 內容 |
 |---|---|---|
